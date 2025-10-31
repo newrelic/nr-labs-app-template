@@ -1,0 +1,7 @@
+{
+  "schemaType": "LAUNCHER",
+  "id": "root-launcher",
+  "displayName": "{{ PROJECT_NAME }}",
+  "description": "{{ APP_DESCRIPTION }}",
+  "rootNerdletId": "root-nerdlet"
+}

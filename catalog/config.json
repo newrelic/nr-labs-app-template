@@ -1,0 +1,19 @@
+{
+  "tagline": "{{ PROJECT_NAME }}",
+  "repository": "https://github.com/newrelic/{{ PROJECT_NAME }}.git",
+  "details": "{{ APP_DESCRIPTION }}",
+  "categoryTerms": [],
+  "keywords": ["labs", "nrlabs"],
+  "support": {
+    "issues": {
+      "url": "https://github.com/newrelic/{{ PROJECT_NAME }}/issues"
+    },
+    "email": {
+      "address": "opensource+{{ PROJECT_NAME }}@newrelic.com"
+    },
+    "community": {
+      "url": "https://github.com/newrelic/{{ PROJECT_NAME }}/issues"
+    }
+  },
+  "whatsNew": "{{ PROJECT_NAME }} Release"
+}
