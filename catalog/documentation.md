@@ -4,7 +4,7 @@
 
 ## Open Source License
 
-This project is distributed under the [Apache 2 license](https://github.com/newrelic/nr1-labs-template/blob/main/LICENSE).
+This project is distributed under the [Apache 2 license](https://github.com/newrelic/{{ PROJECT_NAME }}/blob/main/LICENSE).
 
 ## Community Support
 
@@ -12,7 +12,7 @@ New Relic hosts and moderates an online forum where you can interact with New Re
 
 [https://discuss.newrelic.com/](https://discuss.newrelic.com/)
 
-Please do not report issues with AQM to New Relic Global Technical Support. Instead, visit the [`Explorers Hub`](https://discuss.newrelic.com/c/build-on-new-relic) for troubleshooting and best-practices.
+Please do not report issues with {{ PROJECT_NAME }} to New Relic Global Technical Support. Instead, visit the [`Explorers Hub`](https://discuss.newrelic.com/c/build-on-new-relic) for troubleshooting and best-practices.
 
 ## Issues / Enhancement Requests
 
